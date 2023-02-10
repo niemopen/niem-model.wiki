@@ -4,27 +4,27 @@ Contents:
 
 - [NIEM Minor Version](#niem-minor-version)
 - [NIEM Major Version](#niem-major-version)
-- [New domain published in a version](#new-domain-published-in-a-version)
+- [Add a New Domain](#add-a-new-domain)
 
 ## NIEM Minor Version
 
 ### Update Content
 
 - Update domains and domain code tables _(domains + Lead Developer)_
-- Build a Core Supplement (if needed) to address Core issues and to publish updated Core code tables without changing the primary Core namespace _(Lead Developer)_
+- If needed, add a Core Supplement to address Core-related issues without changing the primary Core namespace _(Lead Developer)_
 
 ### Update Tools
 
-- Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to add the new release _(Lead Developer)_
-- Update [Movement](https://beta.movement.niem.gov/#/) to replace the release _(Lead Developer)_
-- Update the [Migration Tool](https://tools.niem.gov/niemtools/home.iepd) to add new mappings between the previous NIEM release and the new release _(Lead Developer)_ 
-- Contact the WMA Portal team to update the list of available NIEM releases _(Lead Developer)_
+- Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to add the new version _(Lead Developer)_
+- Update [Movement](https://beta.movement.niem.gov/#/) to replace the old version with the new one _(Lead Developer)_
+- Update the [Migration Tool](https://tools.niem.gov/niemtools/home.iepd) to add new mappings between the previous NIEM version and the new one _(Lead Developer)_ 
+- Contact the WMA Portal team to update the list of available NIEM versions _(Lead Developer)_
 
 ### Post Package
 
-- Post package to <https://release.niem.gov/niem> _(Lead Developer)_
+- **(Update step for OASIS)** Post package to <https://release.niem.gov/niem> _(Lead Developer)_
   - Add version-specific redirects to target namespace URLs resolve to schemas
-- Post package to <https://github.com/NIEM/NIEM-Releases> _(Lead Developer)_
+- Commit package to <https://github.com/niemopen/niem-model> _(Lead Developer)_
 
 ### Update Websites
 
@@ -37,7 +37,7 @@ Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
 Update [niemopen.org](https://niemopen.org) _(NIEM Management Office)_
 
-_links below to be updated_
+**(Update step for OASIS)**
 
 - Update the [Home page](https://www.niem.gov/) current release card on niem.gov
 - Update the [History](https://www.niem.gov/about-niem/history) page on niem.gov
@@ -65,16 +65,16 @@ Update the items listed above for a minor version, plus:
 
 ### Update Specifications
 
+**(Update step for OASIS)**
+
 - Update the [Naming and Design Rules (NDR) Specification](https://reference.niem.gov/niem/specification/naming-and-design-rules/) with NIEM model architecture changes _(NTAC)_
 - Update the [Model Package Description (MPD) Specification](https://reference.niem.gov/niem/specification/model-package-description/) with NIEM IEPD architecture changes _(NTAC)_
 - Update the [Conformance Specification](https://reference.niem.gov/niem/specification/conformance/) to sync references to the new NIEM release and specification versions _(NTAC)_
 
 ### Update Tools
 
+- Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to support architecture changes _(Lead Developer)_
 - Update [Conformance Testing Assistant (ConTesA)](https://tools.niem.gov/contesa/) to add the new NDR Schematron rules _(Lead Developer)_
-- If applicable:
-  - Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to support architecture changes _(Lead Developer)_
-  - Update [Movement](https://beta.movement.niem.gov/#/) to support architecture changes _(Lead Developer)_
 
 ### Update Websites
 
@@ -87,6 +87,8 @@ Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
 ### Other
 
+**(Update step for OASIS)**
+
 - Update the [Template IEPD](https://github.com/NIEM/Template-IEPD) repo to use the updated MPD specification and the new major release in the example schema and instance _(Lead Developer)_
 
 ---
@@ -95,7 +97,9 @@ Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
 ### Update Websites
 
-Update [niem.gov](https://niem.gov) _(NIEM Management Office)_
+Update [niemopen.org](https://niemopen.org) _(NIEM Management Office)_
+
+**(Update step for OASIS)**
 
 - Update the [NIEM flower petal diagram](https://www.niem.gov/about-niem) (image of Core + domains)
 - Create new domain word cloud diagram for the domain's community page on niem.gov _(Lead Developer)_
