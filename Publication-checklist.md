@@ -1,32 +1,26 @@
 This page outlines the tools and products that must be updated and the other activities that occur when a NIEM release is published.
 
-Contents:
+## NIEM minor version
 
-- [NIEM Minor Version](#niem-minor-version)
-- [NIEM Major Version](#niem-major-version)
-- [Add a New Domain](#add-a-new-domain)
-
-## NIEM Minor Version
-
-### Update Content
+### Update content
 
 - Update domains and domain code tables _(domains + Lead Developer)_
 - If needed, add a Core Supplement to address Core-related issues without changing the primary Core namespace _(Lead Developer)_
 
-### Update Tools
+### Update tools
 
 - Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to add the new version _(Lead Developer)_
 - Update [Movement](https://beta.movement.niem.gov/#/) to replace the old version with the new one _(Lead Developer)_
 - Update the [Migration Tool](https://tools.niem.gov/niemtools/home.iepd) to add new mappings between the previous NIEM version and the new one _(Lead Developer)_ 
 - Contact the WMA Portal team to update the list of available NIEM versions _(Lead Developer)_
 
-### Post Package
+### Post package
 
 - **(Update step for OASIS)** Post package to <https://release.niem.gov/niem> _(Lead Developer)_
   - Add version-specific redirects to target namespace URLs resolve to schemas
 - Commit package to <https://github.com/niemopen/niem-model> _(Lead Developer)_
 
-### Update Websites
+### Update websites
 
 Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
@@ -52,18 +46,18 @@ Update [Wikipedia](https://en.wikipedia.org/wiki/National_Information_Exchange_M
 
 ---
 
-## NIEM Major Version
+## NIEM major version
 
 Update the items listed above for a minor version, plus:
 
-### Update Content
+### Update content
 
 - Merge content from Core Supplements back into their primary namespaces _(Lead Developer)_
 - Review Core-related issues _(NBAC Harmonization Workgroup)_
 - Perform Core and cross-domain harmonization _(NBAC Harmonization Workgroup)_
 - Update content to reflect new NDR rules as applicable _(NBAC and Lead Developer)_
 
-### Update Specifications
+### Update specifications
 
 **(Update step for OASIS)**
 
@@ -71,12 +65,12 @@ Update the items listed above for a minor version, plus:
 - Update the [Model Package Description (MPD) Specification](https://reference.niem.gov/niem/specification/model-package-description/) with NIEM IEPD architecture changes _(NTAC)_
 - Update the [Conformance Specification](https://reference.niem.gov/niem/specification/conformance/) to sync references to the new NIEM release and specification versions _(NTAC)_
 
-### Update Tools
+### Update tools
 
 - Update the [Schema Subset Generation Tool (SSGT)](https://tools.niem.gov/niemtools/home.iepd) to support architecture changes _(Lead Developer)_
 - Update [Conformance Testing Assistant (ConTesA)](https://tools.niem.gov/contesa/) to add the new NDR Schematron rules _(Lead Developer)_
 
-### Update Websites
+### Update websites
 
 Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
@@ -93,9 +87,9 @@ Update [niem.github.io](https://niem.github.io) _(Lead Developer)_
 
 ---
 
-## New domain published in a version
+## Add a new domain
 
-### Update Websites
+### Update websites
 
 Update [niemopen.org](https://niemopen.org) _(NIEM Management Office)_
 
