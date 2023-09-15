@@ -25,9 +25,12 @@ Note: To correctly import international characters from a UTF-8 CSV file into Ex
 
 Canada Post Addressing Guidelines
 
-https://www.canadapost.ca/tools/pg/manual/PGaddress-e.asp
+English and French versions of the code sets are now listed on separate language-specific pages:
 
-- See section 4 "Symbols and Abbreviations Recognized by Canada Post" for codes
+- https://www.canadapost-postescanada.ca/cpc/en/support/articles/addressing-guidelines/symbols-and-abbreviations.page?
+- https://www.canadapost-postescanada.ca/scp/fr/soutien/sujet/directives-adressage/symboles-et-abreviations.page?
+
+See the section "Symbols and Abbreviations Recognized by Canada Post" on each page for the code sets
 
 ## Commodity codes
 
