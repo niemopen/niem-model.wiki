@@ -51,9 +51,19 @@ US Department of Justice (DOJ) Drug Enforcement Agency (DEA) Diversion Control D
 
 https://www.deadiversion.usdoj.gov/schedules/
 
-- Click on "DEA Drug Code Number" under the "Controlled Substances" column
+**Class Schedule Codes**
+
+- Click on [Definition of Controlled Substance Schedules](https://www.deadiversion.usdoj.gov/schedules/#define) 
+
+**Drug Category Codes**
+
+- *Could not find the list on the DEA site*
+
+**Drug Codes**
+
+- Click on "Controlled Substance Code Number" under the "Controlled Substances" column
 - Copy/paste from PDF to Excel.
-- Note: Multi-line PDF definitions will paste into separate rows
+- Note: Multi-line PDF definitions will paste into separate rows and will need to be adjusted
 
 ## FIPS US state and county codes
 
