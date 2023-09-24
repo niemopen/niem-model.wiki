@@ -1,9 +1,11 @@
 
 The following are the sources for the code tables that are maintained by the NIEM Business Architecture Committee (NBAC).  There are additional code tables that are managed and/or maintained by domains and are not included below.
 
-## General Notes
+## Important notices for Excel
 
-### Importing CSVs into Excel
+If you use Excel as part of updating codes, please review the following:
+
+### Importing CSVs
 
 To correctly import international characters from a UTF-8 CSV file into Excel with the correct character encodings:
 
@@ -11,7 +13,9 @@ To correctly import international characters from a UTF-8 CSV file into Excel wi
 - Select the file
 - Change the "File Origin" field in the top left corner from "1252: Western European (Windows)" to "65001: Unicode (UTF-8)"
 
-### Make code cells Text fields in Excel
+### Code column format
+
+Change the code column format from "**General**" to "**Text**" for numeric codes.
 
 Excel will strip leading zeroes, drop decimal values, and other adjust values if the field type is left as "General"
 
@@ -141,6 +145,10 @@ https://www.phmsa.dot.gov/standards-rulemaking/hazmat/phmsas-online-cfr-ocfr
 - Go to oCFR Tool (under "Related Links" from left sidebar)
 - Go to tab "Table of Hazardous Materials and Appendices" at top of page
 - Click "Download Hazmat Table" at bottom of search form
+
+## HL7 religion codes
+
+- Code table at https://build.fhir.org/ig/HL7/UTG/CodeSystem-v3-ReligiousAffiliation.html, or search for "hl7 religion codes"
 
 ## ISO 3166-1 country codes
 
