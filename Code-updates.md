@@ -49,12 +49,10 @@ Standard Classification of Transported Goods (SCTG) Commodity Code List
 
 https://bhs.econ.census.gov/bhsphpext/brdsearch/scs_code.html
 
-- Use the link above or go to the "Commodity Flow Survey" page on the US Census Bureau website
-- Click on "Commodity Codes List" by the search box
-- Codes will appear in nested drop-downs.
-- Save the HTML file and parse the codes and definitions from the `<li>` tags.
+- Search Google for "sctg commodity codes"
+- See if the Bureau for Transportation Statistics has something more recent than the [2017 CFS - Commodity Code (SCTG) Manual](https://www.bts.gov/surveys/commodity-flow-survey/2017-cfs-commodity-code-sctg-manual)
 
-Note: There is a PDF manual also available but the HTML file will be much easier to parse.  Use the manual to determine the version information.
+Note: Check the PDF manual for the version.  The HTML file will be much easier to parse.
 
 ## DEA Controlled Substances
 
