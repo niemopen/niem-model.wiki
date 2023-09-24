@@ -51,6 +51,29 @@ text.
 
 This is the deepest level to be used in markdown, because six # gets transformed into a Reference tag.
 
+### Pandoc tips
+
+Here is a customized command line which will generate HTML from this markdown file (named niem-model-v6.0-psd01.md), if needed:
+
+```sh
+pandoc -f gfm -t html niem-model-v6.0-psd01.md -c styles/markdown-styles-v1.7.3a.css --toc --toc-depth=5 -s -o niem-model-v6.0-psd01.html --metadata title="NIEM Model Version 6.0"
+```
+
+NOTES:
+
+- The two .css files included in the "styles" directory are also online:
+  - https://docs.oasis-open.org/templates/css/markdown-styles-v1.7.3.css
+  - https://docs.oasis-open.org/templates/css/markdown-styles-v1.7.3a.css (this one produces HTML that resembles the github display more closely, especially for blocks of code)
+- If you want to use one of the included .css files in pandoc, or develop a different .css file, simply link to it (using -c styles/markdown-styles-v1.7.3a.css) instead of the online files.
+
+OASIS staff are currently using pandoc 3.0 from https://github.com/jgm/pandoc/releases/tag/3.0.
+
+This also requires the presence of a .css file containing the HTML styles (like styles/markdown-styles-v1.7.3.css).
+
+Note this command generates a Table of Contents (TOC) in HTML which is located at the top of the HTML document, and which requires additional editing in order to be published in the expected OASIS style. This editing will be handled by OASIS staff during publication.
+
+A TC may use other ways to generate HTML from markdown, and may generate a TOC in a different way.
+
 ## Git tips
 
 ### Line endings
