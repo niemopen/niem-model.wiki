@@ -7,19 +7,11 @@ FIGURE EXAMPLE:
 
 The caption is best placed ABOVE figure, so a hyperlink to it will actually display the figure, instead of rendering the figure off the screen above the caption. The same placement should be used for table captions.
 
-#### Figure 1 -- Title of Figure
-
-![image-label should be meaningful](images/image_0.png)
-
 ```markdown
 #### Figure 1 -- Title of Figure
 
 ![image-label should be meaningful](images/image_0.png)
 ```
-
-#### Figure 2 -- OpenC2 Message Exchange
-
-![message exchange](images/image_1.png)
 
 ```markdown
 #### Figure 2 -- OpenC2 Message Exchange
