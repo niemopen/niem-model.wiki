@@ -80,11 +80,26 @@ US Census Bureau Federal Information Processing Series (FIPS)
 
 https://www.census.gov/programs-surveys/geography/geographies/reference-files.html
 
-- From the US Census Bureau home page, go to "Browse by topic" / "Geography" / "Geographies" / "Reference Files", or use the link above
-- Starting with the current year, work backwards looking for the most recent update of "YYYY FIPS Codes"
+- Go to the [US Census Bureau home page](https://www.census.gov/)
+- Go to [Surveys and Programs](https://www.census.gov/programs-surveys.html)
+- Go to [Geography Program](https://www.census.gov/programs-surveys/geography.html) - page 2 of program list
+- Go to [Reference Files - view more](https://www.census.gov/geographies/reference-files.html)
+- Starting with the current year, work backwards looking for the most recent update of "YYYY ... FIPS Codes"
 - Download both spreadsheets to get the state and the county codes
-- Remove "00" region and division codes from the state-geocodes list
-- Filter on Summary Level "050" for county codes from the all-geocodes list
+
+*NIEM 6.0 last updated to the 2022 Population Estimates FIPS Codes, Internet Release Date August 2023*
+
+**State codes**
+
+- From the [2022 Census Bureau Region and Division Codes and State FIPS Codes](https://www2.census.gov/programs-surveys/popest/geographies/2022/state-geocodes-v2022.xlsx) download file (state-geocodes-v2022.xlsx)
+- Filter out "00" values from the "State (FIPS)" column
+- Use the "State (FIPS)" column as the code and the "Name" column as the Definition
+
+**County codes**
+
+- From the [2022 State, County, Minor Civil Division, and Incorporated Place FIPS Codes](https://www2.census.gov/programs-surveys/popest/geographies/2022/all-geocodes-v2022.xlsx) download file (all-geocodes-v2022.xlsx)
+- Filter on Summary Level "050" for county codes
+- Concatenate the 2-digit State FIPS Code with the 3-digit County FIPS Code to get the unique 5-digit county code for NIEM 
 
 ## Hazmat codes
 
