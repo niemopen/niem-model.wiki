@@ -1,25 +1,36 @@
 
-The following is a list of code tables that are maintained by the NIEM Business Architecture Committee (NBAC).  There are additional code tables that are managed and/or maintained by domains and are not included below.
-
-- [Canada Post](#canada-post)
-- [Commodity codes](#commodity-codes)
-- [DEA Controlled Substances](#dea-controlled-substances)
-- [FIPS US state and county codes](#fips-us-state-and-county-codes)
-- [Hazmat codes](#hazmat-codes)
-- [ISO 3166-1 country codes](#iso-3166-1-country-codes)
-- [ISO 4217 currency codes](#iso-4217-currency-codes)
-- [ISO 639-3 language codes](#iso-639-3-language-codes)
-- [OCCS facility codes](#occs-facility-codes)
-- [Standard Occupational Classification (SOC) System codes](#standard-occupational-classification-soc-system-codes)
-- [UNECE Recommendation 20](#unece-recommendation-20)
-- [USPS codes](#usps-codes)
-- [xCard](#xcard)
+The following are the sources for the code tables that are maintained by the NIEM Business Architecture Committee (NBAC).  There are additional code tables that are managed and/or maintained by domains and are not included below.
 
 Note: To correctly import international characters from a UTF-8 CSV file into Excel:
 
 - Go to the "Data" tab and click "From Text/CSV"
 - Select the file
 - Change the "File Origin" field in the top left corner from "1252: Western European (Windows)" to "65001: Unicode (UTF-8)"
+
+## Bureau of Labor Statistics (BLS) 
+
+**Occupation codes**
+
+NIEM contains separate code sets corresponding to the SOC's major, minor, broad, and detailed occupation groups.  These can be found in a spreadsheet.  Major updates are made approximately every 10 years.  Minor updates may be made periodically.
+
+- Go to the "Standard Occupational Classification" page at https://www.bls.gov/soc/
+- Go to the latest Standard Occupational Classification System ("2018 SOC System")
+- Go to "2018 SOC Downloadable Materials"
+- Download [2018 SOC Definitions (XSLX)](https://www.bls.gov/soc/2018/soc_2018_definitions.xlsx)
+- Check the update information at the top
+  - Latest update checked for NIEM 6.0: `November 2017 (for reference year January 2018 - Updated April 15, 2020)`
+
+**Education level codes**
+
+NIEM uses the descriptive text at https://www.bls.gov/emp/documentation/definitions.htm#education for education level codes.  
+
+This text is split into NIEM code and definition fields, using the first period and space as the delimiter.
+
+Example:
+
+- BLS text: Doctoral or professional degree. Completion of a doctoral degree (Ph.D.) or professional degree usually requires at least 3 years of full-time academic work beyond a bachelor's degree.
+- NIEM code: Doctoral or professional degree
+- NIEM definition: Completion of a doctoral degree (Ph.D.) or professional degree usually requires at least 3 years of full-time academic work beyond a bachelor's degree.
 
 ## Canada Post
 
