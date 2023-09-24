@@ -1,11 +1,19 @@
 
 The following are the sources for the code tables that are maintained by the NIEM Business Architecture Committee (NBAC).  There are additional code tables that are managed and/or maintained by domains and are not included below.
 
-Note: To correctly import international characters from a UTF-8 CSV file into Excel:
+## General Notes
+
+### Importing CSVs into Excel
+
+To correctly import international characters from a UTF-8 CSV file into Excel with the correct character encodings:
 
 - Go to the "Data" tab and click "From Text/CSV"
 - Select the file
 - Change the "File Origin" field in the top left corner from "1252: Western European (Windows)" to "65001: Unicode (UTF-8)"
+
+### Make code cells Text fields in Excel
+
+Excel will strip leading zeroes, drop decimal values, and other adjust values if the field type is left as "General"
 
 ## Bureau of Labor Statistics (BLS) 
 
@@ -100,6 +108,27 @@ https://www.census.gov/programs-surveys/geography/geographies/reference-files.ht
 - From the [2022 State, County, Minor Civil Division, and Incorporated Place FIPS Codes](https://www2.census.gov/programs-surveys/popest/geographies/2022/all-geocodes-v2022.xlsx) download file (all-geocodes-v2022.xlsx)
 - Filter on Summary Level "050" for county codes
 - Concatenate the 2-digit State FIPS Code with the 3-digit County FIPS Code to get the unique 5-digit county code for NIEM 
+
+## GENC codes
+
+Geopolitical Entities, Names, and Codes
+
+- Find the latest sets at [GENC Standard Content Baselines](https://nsgreg.nga.mil/genc/contentBaseline.jsp?authority=GENC)
+- Find the latest published set (e.g., 3-12) under the correct section
+
+**Notes:**
+
+- 3-12 errors: The XML for the last published set (3-12) and the <current> codes have missing fields (char3Code, char2Code, numericCode, name, shortName, fullName) and incorrect character encodings, making this format temporarily unusable for updated the NIEM code sets.  The 3-11 version did not have these errors.
+  - Work-around: Copy table data from https://nsgreg.nga.mil/registries/browse/results.jsp?registryType=genc.  Set the As-of Date to the date the standard was published. 
+- Do not include codes that are marked as "Exclusion" in the GENC sets.
+
+**Country codes**
+
+- From the geo-political section, get the data for the 3-character, 2-character, and numeric codes
+
+**Country division codes, e.g., international states**
+
+- From the geo-division section, get the data for the 6-character codes
 
 ## Hazmat codes
 
