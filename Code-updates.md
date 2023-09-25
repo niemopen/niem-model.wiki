@@ -15,9 +15,9 @@ To correctly import international characters from a UTF-8 CSV file into Excel wi
 
 ### Code column format
 
-Change the code column format from "**General**" to "**Text**" for numeric codes.
+**Change the code column format from "*General*" to "*Text*" for numeric codes.**
 
-Excel will strip leading zeroes, drop decimal values, and other adjust values if the field type is left as "General"
+Excel will strip leading zeroes and drop decimal values from numbers if the field type is left as "General".
 
 ## BLS occupations (SOC)
 
