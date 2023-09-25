@@ -19,7 +19,7 @@ Change the code column format from "**General**" to "**Text**" for numeric codes
 
 Excel will strip leading zeroes, drop decimal values, and other adjust values if the field type is left as "General"
 
-## BLS SOC Codes
+## BLS education and occupations (SOC)
 
 Bureau of Labor Statistics (BLS) Standard Occupational Classification (SOC) Codes
 
@@ -57,7 +57,7 @@ English and French versions of the code sets are now listed on separate language
 
 See the section "Symbols and Abbreviations Recognized by Canada Post" on each page for the code sets
 
-## Commodity codes
+## Commodity (SCTG)
 
 Standard Classification of Transported Goods (SCTG) Commodity Code List
 
@@ -68,7 +68,7 @@ https://bhs.econ.census.gov/bhsphpext/brdsearch/scs_code.html
 
 Note: Check the PDF manual for the version.  The HTML file will be much easier to parse.
 
-## DEA Controlled Substances
+## DEA controlled substances
 
 US Department of Justice (DOJ) Drug Enforcement Agency (DEA) Diversion Control Division
 
@@ -88,7 +88,7 @@ https://www.deadiversion.usdoj.gov/schedules/
 - Copy/paste from PDF to Excel.
 - Note: Multi-line PDF definitions will paste into separate rows and will need to be adjusted
 
-## FIPS US state and county codes
+## FIPS US states and counties
 
 US Census Bureau Federal Information Processing Series (FIPS)
 
@@ -115,7 +115,7 @@ https://www.census.gov/programs-surveys/geography/geographies/reference-files.ht
 - Filter on Summary Level "050" for county codes
 - Concatenate the 2-digit State FIPS Code with the 3-digit County FIPS Code to get the unique 5-digit county code for NIEM 
 
-## GENC codes
+## GENC countries and subdivisions
 
 Geopolitical Entities, Names, and Codes
 
@@ -136,7 +136,7 @@ Geopolitical Entities, Names, and Codes
 
 - From the geo-division section, get the data for the 6-character codes
 
-## Hazmat codes
+## Hazardous materials
 
 US Department of Transportation
 Pipeline and Hazardous Materials Safety Administration
@@ -148,11 +148,11 @@ https://www.phmsa.dot.gov/standards-rulemaking/hazmat/phmsas-online-cfr-ocfr
 - Go to tab "Table of Hazardous Materials and Appendices" at top of page
 - Click "Download Hazmat Table" at bottom of search form
 
-## HL7 religion codes
+## HL7 religions
 
 - Code table at https://build.fhir.org/ig/HL7/UTG/CodeSystem-v3-ReligiousAffiliation.html, or search for "hl7 religion codes"
 
-## ISO 3166-1 country codes
+## ISO 3166-1 countries
 
 https://www.iso.org/iso-3166-country-codes.html
 
@@ -164,7 +164,7 @@ Country codes are free to use but the csv, xml, and xls formats are only availab
 
 Note: From the ISO 3166 landing page, click on "archive of changes to the standard" to get to pdfs or other files describing published updates to ISO 3166:1 and ISO 3166:2.  These likely won't be very suitable for actual code updates, but may be helpful to review.
 
-## ISO 4217 currency codes
+## ISO 4217 currencies
 
 https://www.iso.org/iso-4217-currency-codes.html
 
@@ -175,7 +175,7 @@ https://www.iso.org/iso-4217-currency-codes.html
 
 Note: The publish date in the spreadsheet may be more recent than the release date on the website.
 
-## ISO 639-3 language codes
+## ISO 639-3 languages
 
 https://iso639-3.sil.org/
 
@@ -186,7 +186,7 @@ https://iso639-3.sil.org/
 
 Notes: The release date is in the download filename.
 
-## ISO 639-5 language family codes
+## ISO 639-5 language families
 
 The Library of Congress
 Network Development and MARC Standards Office
@@ -196,7 +196,7 @@ https://www.loc.gov/standards/iso639-5/index.html
 - Click on the "ISO 639-5 Code List" link on the right
 - Note: From the ISO 639-5 home page, click on the "ISO 639-5 Change Notice" link on the right to see if changes have been made since the last update.
 
-## NCES CIP codes
+## NCES instructional programs (CIP)
 
 National Center for Education Statistics (NCES) Classification of Instructional Programs (CIP)
 
@@ -206,6 +206,11 @@ NIEM uses the 2-digit high-level CIP codes.
 - Under Resources, go to the Download section
 - Download the `CIPCode 2020` spreadsheet
 
+### OPM education levels
+
+- Go to https://dw.opm.gov/datastandards/referenceData/1435/current?index=E
+
+
 ## OCCS facility codes
 
 Founded in 1948, CSI is a national association of almost 7,000 experts in building construction and the materials used therein.
@@ -214,7 +219,7 @@ https://www.csiresources.org/standards/omniclass
 
 - Download "Table 11 - Construction Entities by Function"
 
-## UNECE Recommendation 20
+## UNECE Rec 20 units
 
 Codes for Units of Measure used in International Trade
 
