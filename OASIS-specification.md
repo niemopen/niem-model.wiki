@@ -1,5 +1,5 @@
 
-## Examples and tips from the OASIS specification template
+## Examples and tips for the OASIS specification template
 
 ### Figures and Captions
 
@@ -29,20 +29,6 @@ Or use `-------` as a line in Markdown.
 
 ### Section Headings
 
-OASIS style typical point sizes for headings:
-
-- h1{font-size:18pt}
-- h2{font-size:14pt}
-- h3{font-size:13pt}
-- h4{font-size:12pt}
-- h5{font-size:11pt}
-
-Also - for main title - 24pt.
-
-Titles, subtitles, and section headings should use the light blue color "color: #446CAA;"
-
-normal text and headings should use: font-family: LiberationSans, Arial, Helvetica, sans-serif; font-size:12pt;
-
 #### 2.1.1.1 Level 4 Example Heading
 
 text.
@@ -51,7 +37,7 @@ text.
 
 This is the deepest level to be used in markdown, because six # gets transformed into a Reference tag.
 
-### Pandoc tips
+## Pandoc tips
 
 Here is a customized command line which will generate HTML from this markdown file (named niem-model-v6.0-psd01.md), if needed:
 
@@ -73,19 +59,3 @@ This also requires the presence of a .css file containing the HTML styles (like 
 Note this command generates a Table of Contents (TOC) in HTML which is located at the top of the HTML document, and which requires additional editing in order to be published in the expected OASIS style. This editing will be handled by OASIS staff during publication.
 
 A TC may use other ways to generate HTML from markdown, and may generate a TOC in a different way.
-
-## Git tips
-
-### Line endings
-
-Before committing text files to the repo, make sure your git config line endings are set to commit as LF, not CRLF.
-
-From the project folder, set one of the following:
-
-- `git config core.autocrlf input` - Checkout as is, commit as LF
-- `git config core.autocrlf true` - Checkout as CRLF, commit as LF
-
-Notes:
-
-- Add the `--global` flag after `git config` to apply this setting to all repos
-- See https://www.git-scm.com/book/en/v2/Customizing-Git-Git-Configuration#_formatting_and_whitespace for more
