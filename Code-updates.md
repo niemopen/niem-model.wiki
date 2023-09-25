@@ -19,7 +19,7 @@ Change the code column format from "**General**" to "**Text**" for numeric codes
 
 Excel will strip leading zeroes, drop decimal values, and other adjust values if the field type is left as "General"
 
-## BLS education and occupations (SOC)
+## BLS occupations (SOC)
 
 Bureau of Labor Statistics (BLS) Standard Occupational Classification (SOC) Codes
 
@@ -196,7 +196,7 @@ https://www.loc.gov/standards/iso639-5/index.html
 - Click on the "ISO 639-5 Code List" link on the right
 - Note: From the ISO 639-5 home page, click on the "ISO 639-5 Change Notice" link on the right to see if changes have been made since the last update.
 
-## NCES instructional programs (CIP)
+## NCES instructional programs
 
 National Center for Education Statistics (NCES) Classification of Instructional Programs (CIP)
 
@@ -206,7 +206,7 @@ NIEM uses the 2-digit high-level CIP codes.
 - Under Resources, go to the Download section
 - Download the `CIPCode 2020` spreadsheet
 
-### OPM education levels
+## OPM education levels
 
 - Go to https://dw.opm.gov/datastandards/referenceData/1435/current?index=E
 
