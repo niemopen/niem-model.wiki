@@ -19,7 +19,9 @@ Change the code column format from "**General**" to "**Text**" for numeric codes
 
 Excel will strip leading zeroes, drop decimal values, and other adjust values if the field type is left as "General"
 
-## Bureau of Labor Statistics (BLS) 
+## BLS SOC Codes
+
+Bureau of Labor Statistics (BLS) Standard Occupational Classification (SOC) Codes
 
 **Occupation codes**
 
@@ -211,15 +213,6 @@ Founded in 1948, CSI is a national association of almost 7,000 experts in buildi
 https://www.csiresources.org/standards/omniclass
 
 - Download "Table 11 - Construction Entities by Function"
-
-## Standard Occupational Classification (SOC) System codes
-
-https://www.bls.gov/soc/
-
-- Go to the most recent "SOC System" link
-- Go to "YYYY SOC Downloadable Materials"
-- Click on "YYYY SOC Structure (XLSX)"
-- Filter to remove blanks on each code column to get the appropriate group of codes
 
 ## UNECE Recommendation 20
 
