@@ -210,7 +210,6 @@ NIEM uses the 2-digit high-level CIP codes.
 
 - Go to https://dw.opm.gov/datastandards/referenceData/1435/current?index=E
 
-
 ## OCCS facility codes
 
 Founded in 1948, CSI is a national association of almost 7,000 experts in building construction and the materials used therein.
@@ -218,6 +217,8 @@ Founded in 1948, CSI is a national association of almost 7,000 experts in buildi
 https://www.csiresources.org/standards/omniclass
 
 - Download "Table 11 - Construction Entities by Function"
+
+*Codes now require a license*
 
 ## UNECE Rec 20 units
 
