@@ -194,6 +194,16 @@ https://www.loc.gov/standards/iso639-5/index.html
 - Click on the "ISO 639-5 Code List" link on the right
 - Note: From the ISO 639-5 home page, click on the "ISO 639-5 Change Notice" link on the right to see if changes have been made since the last update.
 
+## NCES CIP codes
+
+National Center for Education Statistics (NCES) Classification of Instructional Programs (CIP)
+
+NIEM uses the 2-digit high-level CIP codes.
+
+- Go to https://nces.ed.gov/ipeds/cipcode/resources.aspx?y=56
+- Under Resources, go to the Download section
+- Download the `CIPCode 2020` spreadsheet
+
 ## OCCS facility codes
 
 Founded in 1948, CSI is a national association of almost 7,000 experts in building construction and the materials used therein.
